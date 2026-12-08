@@ -14,6 +14,7 @@ import AnimatedFavicon from './components/AnimatedFavicon';
 import Chatbot from './components/Chatbot';
 import ChatbotFAB from './components/ChatbotFAB';
 import WhatsAppButton from './components/WhatsAppButton';
+import CareersPage from "./pages/CareersPage";
 
 
 const App: React.FC = () => {
@@ -33,6 +34,7 @@ const App: React.FC = () => {
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
               <Route path="/terms-of-service" element={<TermsOfServicePage />} />
+              <Route path="/careers" element={<CareersPage />} />
             </Routes>
           </main>
           <Footer />
